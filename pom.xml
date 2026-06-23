@@ -8,7 +8,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.beangle.bundles</groupId>
   <artifactId>beangle-bundles-parent</artifactId>
-  <version>0.0.3</version>
+  <version>0.0.4</version>
   <packaging>pom</packaging>
   <name>Beangle Bundles Parent</name>
 
